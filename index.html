@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Thoughtfully handmade greeting cards for birthdays, anniversaries, thank-yous and personalised gifts.">
+<title>Floral Greetings | Handmade with Love</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">THOUGHTFULLY HANDMADE • MADE TO MAKE SOMEONE SMILE</div>
+<header>
+  <a class="logo" href="#home">Floral Greetings<small>HANDMADE WITH LOVE</small></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#shop">Shop Cards</a><a href="#about">Our Story</a><a href="#contact">Contact</a><a class="insta" href="#" target="_blank" rel="noopener">Instagram</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div>
+      <div class="eyebrow">Little cards, lovely feelings</div>
+      <h1>Make every moment feel special.</h1>
+      <p>Discover thoughtfully handmade greeting cards, created with care for birthdays, celebrations and all the little moments worth remembering.</p>
+      <a class="btn" href="#shop">Explore the collection</a> <a class="btn secondary" href="#contact">Custom order</a>
+    </div>
+    <div class="hero-art" aria-label="Decorative greeting card illustration">
+      <div class="hero-card"><span>❀</span><strong>Just for you</strong><small>WITH LOVE</small><span>♡</span></div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="section-head"><div class="eyebrow">Made by hand, sent with heart</div><h2>Shop our cards</h2><p>Choose a card, tap Order Now and we'll finish your order on WhatsApp.</p></div>
+    <div class="filters" id="filters" role="group" aria-label="Card categories"></div>
+    <div class="products" id="products"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-art">✿ ♡ ❀</div>
+    <div><div class="eyebrow">A little about us</div><h2>Made with care, for moments that matter.</h2><p>At Floral Greetings, we believe a handwritten message can make an ordinary day unforgettable. Each card is made with creativity and care, so you can share your feelings in a personal way.</p><a class="btn secondary" href="#contact">Get in touch</a></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-head"><div class="eyebrow">We would love to hear from you</div><h2>Have something special in mind?</h2><p>For orders, custom designs or questions, fill this in and it opens a ready-to-send WhatsApp message.</p></div>
+    <form id="contactForm">
+      <input id="cName" placeholder="Your name" required aria-label="Your name">
+      <select id="cType" aria-label="Occasion"><option>Birthday</option><option>Anniversary</option><option>Thank You</option><option>Personalised</option><option>Something else</option></select>
+      <textarea id="cMsg" rows="4" placeholder="Tell us what you have in mind" required aria-label="Your message"></textarea>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+    <p class="alt">Or <a id="contactBtn" href="#" target="_blank" rel="noopener">chat with us directly</a> · <a class="insta" href="#" target="_blank" rel="noopener">follow us on Instagram</a></p>
+  </section>
+</main>
+<footer><strong>Floral Greetings</strong>Handmade with love, shared with joy.<br><a class="insta" href="#" target="_blank" rel="noopener">Instagram</a> · © <span id="year"></span> Floral Greetings</footer>
+<script src="cards.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
